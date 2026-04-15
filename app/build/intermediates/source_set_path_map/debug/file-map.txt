@@ -1,0 +1,59 @@
+com.example.lmassistant.app-startup-runtime-1.1.1-0 /Users/jpsanchez/.gradle/caches/transforms-3/0095671cf0de38f4511901b8a19cba12/transformed/startup-runtime-1.1.1/res
+com.example.lmassistant.app-constraintlayout-2.0.1-1 /Users/jpsanchez/.gradle/caches/transforms-3/010a3ad51c469648e8f8b56a40b85f50/transformed/constraintlayout-2.0.1/res
+com.example.lmassistant.app-activity-1.8.0-2 /Users/jpsanchez/.gradle/caches/transforms-3/0c9bc45651b3a76b162cb970bdea4e72/transformed/activity-1.8.0/res
+com.example.lmassistant.app-emoji2-1.3.0-3 /Users/jpsanchez/.gradle/caches/transforms-3/0dea2634e13e3cec28144c1aa7c3705f/transformed/emoji2-1.3.0/res
+com.example.lmassistant.app-ui-text-release-4 /Users/jpsanchez/.gradle/caches/transforms-3/10c4c5c36a38c51b40244f0ceb74ecc2/transformed/ui-text-release/res
+com.example.lmassistant.app-ui-release-5 /Users/jpsanchez/.gradle/caches/transforms-3/13c2d391c521a280b1c3dfa758627a98/transformed/ui-release/res
+com.example.lmassistant.app-activity-ktx-1.8.0-6 /Users/jpsanchez/.gradle/caches/transforms-3/14cddb2c332a0d970c1e9d66619371b6/transformed/activity-ktx-1.8.0/res
+com.example.lmassistant.app-material-ripple-release-7 /Users/jpsanchez/.gradle/caches/transforms-3/184e2365a797ecebf20ef74185822a9e/transformed/material-ripple-release/res
+com.example.lmassistant.app-appcompat-1.6.1-8 /Users/jpsanchez/.gradle/caches/transforms-3/1e2f861312ad42faf7384aadd6209d49/transformed/appcompat-1.6.1/res
+com.example.lmassistant.app-ui-util-release-9 /Users/jpsanchez/.gradle/caches/transforms-3/2088b8cd68d8d25725997e649275e313/transformed/ui-util-release/res
+com.example.lmassistant.app-cardview-1.0.0-10 /Users/jpsanchez/.gradle/caches/transforms-3/22e26384dd04e6d50684989214aa0c1b/transformed/cardview-1.0.0/res
+com.example.lmassistant.app-appcompat-resources-1.6.1-11 /Users/jpsanchez/.gradle/caches/transforms-3/271ec94f65a57f94df289c3373f2c5dc/transformed/appcompat-resources-1.6.1/res
+com.example.lmassistant.app-material-icons-core-release-12 /Users/jpsanchez/.gradle/caches/transforms-3/2edc02d3ed2211d2506992d5d45fd808/transformed/material-icons-core-release/res
+com.example.lmassistant.app-runtime-release-13 /Users/jpsanchez/.gradle/caches/transforms-3/31c6b9a5ace310e8eac4cb1e38ec9514/transformed/runtime-release/res
+com.example.lmassistant.app-lifecycle-viewmodel-compose-2.7.0-14 /Users/jpsanchez/.gradle/caches/transforms-3/34bdf244f772de83ac0c3df13538dffc/transformed/lifecycle-viewmodel-compose-2.7.0/res
+com.example.lmassistant.app-animation-release-15 /Users/jpsanchez/.gradle/caches/transforms-3/3638ff7ecd6b338846446244a2f8d65c/transformed/animation-release/res
+com.example.lmassistant.app-animation-core-release-16 /Users/jpsanchez/.gradle/caches/transforms-3/3787427334a56921a61176d79c6f6046/transformed/animation-core-release/res
+com.example.lmassistant.app-material3-release-17 /Users/jpsanchez/.gradle/caches/transforms-3/3dd7bfe21c7e41bf01d59a2f7accf711/transformed/material3-release/res
+com.example.lmassistant.app-ui-geometry-release-18 /Users/jpsanchez/.gradle/caches/transforms-3/511f33fbc5935374317118ac5edc01a6/transformed/ui-geometry-release/res
+com.example.lmassistant.app-core-ktx-1.13.0-19 /Users/jpsanchez/.gradle/caches/transforms-3/549ef5d702b23f20f8fcd40ad3615e94/transformed/core-ktx-1.13.0/res
+com.example.lmassistant.app-recyclerview-1.1.0-20 /Users/jpsanchez/.gradle/caches/transforms-3/5c8fc46914125d0119d65d9e22f7426c/transformed/recyclerview-1.1.0/res
+com.example.lmassistant.app-lifecycle-runtime-2.7.0-21 /Users/jpsanchez/.gradle/caches/transforms-3/61e58967546653404389896cbc189708/transformed/lifecycle-runtime-2.7.0/res
+com.example.lmassistant.app-material-icons-extended-release-22 /Users/jpsanchez/.gradle/caches/transforms-3/689ec7d61041f5c1880e8097d3005489/transformed/material-icons-extended-release/res
+com.example.lmassistant.app-lifecycle-livedata-core-ktx-2.7.0-23 /Users/jpsanchez/.gradle/caches/transforms-3/6b04308775efc809da038ade14dacc16/transformed/lifecycle-livedata-core-ktx-2.7.0/res
+com.example.lmassistant.app-runtime-saveable-release-24 /Users/jpsanchez/.gradle/caches/transforms-3/6b649656f90b0eda357f83cff41a1d10/transformed/runtime-saveable-release/res
+com.example.lmassistant.app-coordinatorlayout-1.1.0-25 /Users/jpsanchez/.gradle/caches/transforms-3/6b7ba88104748c4c51411b9e50e06a30/transformed/coordinatorlayout-1.1.0/res
+com.example.lmassistant.app-annotation-experimental-1.4.0-26 /Users/jpsanchez/.gradle/caches/transforms-3/7ed096d7747b2808f02000acc548fcb8/transformed/annotation-experimental-1.4.0/res
+com.example.lmassistant.app-savedstate-ktx-1.2.1-27 /Users/jpsanchez/.gradle/caches/transforms-3/808bb00963c806aa5ff00e72d4f3a3ce/transformed/savedstate-ktx-1.2.1/res
+com.example.lmassistant.app-core-runtime-2.2.0-28 /Users/jpsanchez/.gradle/caches/transforms-3/80fbe79fb3269821ba091f65b4c61316/transformed/core-runtime-2.2.0/res
+com.example.lmassistant.app-lifecycle-viewmodel-savedstate-2.7.0-29 /Users/jpsanchez/.gradle/caches/transforms-3/84f2fc7b917d4b49b2668e62aed9912c/transformed/lifecycle-viewmodel-savedstate-2.7.0/res
+com.example.lmassistant.app-drawerlayout-1.1.1-30 /Users/jpsanchez/.gradle/caches/transforms-3/87e2a7effb6477558063d7b96ed46841/transformed/drawerlayout-1.1.1/res
+com.example.lmassistant.app-foundation-release-31 /Users/jpsanchez/.gradle/caches/transforms-3/8a6e1b846804ab16182588f0f776c5d1/transformed/foundation-release/res
+com.example.lmassistant.app-lifecycle-process-2.7.0-32 /Users/jpsanchez/.gradle/caches/transforms-3/8a8f6c191b4fede3476d473a789c2c4f/transformed/lifecycle-process-2.7.0/res
+com.example.lmassistant.app-lifecycle-runtime-ktx-2.7.0-33 /Users/jpsanchez/.gradle/caches/transforms-3/8dea6e74a660770373c853104a004b6f/transformed/lifecycle-runtime-ktx-2.7.0/res
+com.example.lmassistant.app-core-1.13.0-34 /Users/jpsanchez/.gradle/caches/transforms-3/8f30f811fda3fc38402aaa8d71296300/transformed/core-1.13.0/res
+com.example.lmassistant.app-profileinstaller-1.3.0-35 /Users/jpsanchez/.gradle/caches/transforms-3/90a64130ec507173f2e223ecf3b43bfc/transformed/profileinstaller-1.3.0/res
+com.example.lmassistant.app-fragment-1.3.6-36 /Users/jpsanchez/.gradle/caches/transforms-3/93d051215dd556919325192e9267394f/transformed/fragment-1.3.6/res
+com.example.lmassistant.app-ui-unit-release-37 /Users/jpsanchez/.gradle/caches/transforms-3/9757f3c3c2f10f7060790a73085a1219/transformed/ui-unit-release/res
+com.example.lmassistant.app-activity-compose-1.8.0-38 /Users/jpsanchez/.gradle/caches/transforms-3/97a6b0a0b86b0ba1c028a5c8be1bbe94/transformed/activity-compose-1.8.0/res
+com.example.lmassistant.app-material-1.12.0-39 /Users/jpsanchez/.gradle/caches/transforms-3/a000b071a291a4ce143d93ff5971981f/transformed/material-1.12.0/res
+com.example.lmassistant.app-transition-1.5.0-40 /Users/jpsanchez/.gradle/caches/transforms-3/a403bd03a7ff11847ad30636ffe760d7/transformed/transition-1.5.0/res
+com.example.lmassistant.app-emoji2-views-helper-1.3.0-41 /Users/jpsanchez/.gradle/caches/transforms-3/a9d28ecc0c8ec54a1961b5885db3f947/transformed/emoji2-views-helper-1.3.0/res
+com.example.lmassistant.app-lifecycle-viewmodel-2.7.0-42 /Users/jpsanchez/.gradle/caches/transforms-3/b4d4effe07c1ad8688e6ec3188e43236/transformed/lifecycle-viewmodel-2.7.0/res
+com.example.lmassistant.app-customview-poolingcontainer-1.0.0-43 /Users/jpsanchez/.gradle/caches/transforms-3/b4d7fa254923c64809b4bdca41e9329a/transformed/customview-poolingcontainer-1.0.0/res
+com.example.lmassistant.app-lifecycle-livedata-2.7.0-44 /Users/jpsanchez/.gradle/caches/transforms-3/b916895c04fd1afa5fd332e1128edb5c/transformed/lifecycle-livedata-2.7.0/res
+com.example.lmassistant.app-ui-graphics-release-45 /Users/jpsanchez/.gradle/caches/transforms-3/d41265c1f757da8d24c95d23cebfa965/transformed/ui-graphics-release/res
+com.example.lmassistant.app-lifecycle-viewmodel-ktx-2.7.0-46 /Users/jpsanchez/.gradle/caches/transforms-3/e7602a0449034be21170680041546e2f/transformed/lifecycle-viewmodel-ktx-2.7.0/res
+com.example.lmassistant.app-foundation-layout-release-47 /Users/jpsanchez/.gradle/caches/transforms-3/ed5d94cc393a051ed68d1b79ec605a6e/transformed/foundation-layout-release/res
+com.example.lmassistant.app-savedstate-1.2.1-48 /Users/jpsanchez/.gradle/caches/transforms-3/ed7d6aa29ffbd7b2b662e1a9828c2e3b/transformed/savedstate-1.2.1/res
+com.example.lmassistant.app-ui-tooling-preview-release-49 /Users/jpsanchez/.gradle/caches/transforms-3/f041b3f3eb3be42f0c9ca66aeebd72dc/transformed/ui-tooling-preview-release/res
+com.example.lmassistant.app-lifecycle-livedata-core-2.7.0-50 /Users/jpsanchez/.gradle/caches/transforms-3/f14687e57a5ea58578d5d30fba7c8a8b/transformed/lifecycle-livedata-core-2.7.0/res
+com.example.lmassistant.app-viewpager2-1.0.0-51 /Users/jpsanchez/.gradle/caches/transforms-3/f9c85a9eb837a3b2135348a55f4d3036/transformed/viewpager2-1.0.0/res
+com.example.lmassistant.app-pngs-52 /Users/jpsanchez/Downloads/android_lm_assistant 2/app/build/generated/res/pngs/debug
+com.example.lmassistant.app-resValues-53 /Users/jpsanchez/Downloads/android_lm_assistant 2/app/build/generated/res/resValues/debug
+com.example.lmassistant.app-packageDebugResources-54 /Users/jpsanchez/Downloads/android_lm_assistant 2/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.lmassistant.app-packageDebugResources-55 /Users/jpsanchez/Downloads/android_lm_assistant 2/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.lmassistant.app-merged_res-56 /Users/jpsanchez/Downloads/android_lm_assistant 2/app/build/intermediates/merged_res/debug
+com.example.lmassistant.app-debug-57 /Users/jpsanchez/Downloads/android_lm_assistant 2/app/src/debug/res
+com.example.lmassistant.app-main-58 /Users/jpsanchez/Downloads/android_lm_assistant 2/app/src/main/res

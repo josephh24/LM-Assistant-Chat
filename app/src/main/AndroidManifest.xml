@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permiso de internet obligatorio -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="LM Assistant"
+        android:theme="@style/Theme.LmAssistant"
+        android:usesCleartextTraffic="true">
+        <!--
+            usesCleartextTraffic="true" es necesario porque LM Studio usa HTTP
+            (no HTTPS) en localhost. NO usar en producción con servidores externos.
+        -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
